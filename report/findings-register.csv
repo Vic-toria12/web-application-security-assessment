@@ -1,0 +1,8 @@
+Finding ID,Title,Area,Target feature,Status,Severity
+WEB-01,SQL Injection,Database Layer,SQL Injection module,Confirmed,High
+WEB-02,SQL Injection (Blind),Database Layer,SQL Injection (Blind) module,Confirmed,High
+WEB-03,OS Command Injection,System Layer,Command Execution module,Confirmed,Critical
+WEB-04,Local File Inclusion,File Handling,File Inclusion module,Confirmed,High
+WEB-05,Stored Cross-Site Scripting,Client-Side/Input Handling,XSS Stored module (guestbook),Confirmed,High
+WEB-06,Reflected Cross-Site Scripting,Client-Side/Input Handling,XSS Reflected module,Confirmed,Medium
+WEB-07,Cross-Site Request Forgery,Session/Access Control,CSRF module (password change),Confirmed,Medium
